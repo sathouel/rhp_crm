@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:contact_id",
+ "creation": "2025-09-29 12:09:31.352234",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "contact_id",
+  "contact_name",
+  "dirty_phone",
+  "cleaned_phone",
+  "email",
+  "data_json"
+ ],
+ "fields": [
+  {
+   "fieldname": "contact_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Contact ID",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "data_json",
+   "fieldtype": "Code",
+   "label": "Data",
+   "options": "JSON",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contact_name",
+   "fieldtype": "Data",
+   "label": "Contact Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "dirty_phone",
+   "fieldtype": "Data",
+   "label": "Dirty Phone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cleaned_phone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Cleaned Phone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-29 12:19:30.730849",
+ "modified_by": "Administrator",
+ "module": "Rhp Crm",
+ "name": "ZC Contact",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "contact_name"
+}
